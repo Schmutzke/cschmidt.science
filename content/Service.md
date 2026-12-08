@@ -50,7 +50,7 @@ description: Committee work, consortium leadership, professional memberships, an
 > _2025–present_
 
 > [!cv] Canadian Writing Centres Association (CWCA)
-> _2024–present_
+> _2024–2026_
 
 > [!cv] International Federation of Library Associations (IFLA)
 > _2023–present_

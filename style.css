@@ -120,10 +120,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .hero .display { align-self: start; padding-top: var(--space-4); }
 .hero-name {
   font-family: var(--gothic); font-weight: 400; text-transform: uppercase; color: var(--ink);
-  font-size: clamp(3.4rem, 15.2vw, 15rem); line-height: 0.86; letter-spacing: 0;
-  margin-top: var(--space-16); white-space: nowrap;
+  font-size: clamp(2.6rem, 5.6vw, 5.2rem); line-height: 0.9; letter-spacing: 0;
+  margin-top: var(--space-8); white-space: nowrap;
 }
-.hero .credits { margin-top: var(--space-4); }
+.hero .credits { margin-top: var(--space-2); font-size: clamp(16px, 1.6vw, 20px); line-height: 1.4; }
 
 /* ---------- Subpage head ---------- */
 .page-head { padding-block: var(--space-16) var(--space-8); }

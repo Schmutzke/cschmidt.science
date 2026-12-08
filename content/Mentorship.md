@@ -16,4 +16,4 @@ My commitment to knowledge as a common good extends to shaping the next generati
 
 ## Supervision Of Theses
 
-I currently co-supervise a Master's thesis at HTWK Leipzig on the impact of LLM-based AI on library search.
+In 2025–2026, I co-supervised a Master's thesis at HTWK Leipzig on the impact of LLM-based AI on library search. The student graduated in 2026.

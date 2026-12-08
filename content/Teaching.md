@@ -17,7 +17,7 @@ I pay close attention to the needs of neurodivergent and first-generation studen
 ## University Courses
 
 > [!cv] Digitalization & Long-Term Preservation
-> _2023–present_
+> _2024–2026_
 >
 > Mandatory for-credit course in the Library and Information Studies Master of Arts program at
 > [Leipzig University of Applied Sciences (HTWK)](https://www.htwk-leipzig.de/en/htwk-leipzig), Leipzig, Germany
@@ -27,7 +27,7 @@ I pay close attention to the needs of neurodivergent and first-generation studen
 >
 > [University of Applied Sciences for Public Administration in Bavaria](https://www.aiv.hfoed.de/en/homepage.html), Munich, Germany
 
-> [!cv] Prompt Engineering for Generative AI
+> [!cv] Prompt & Context Engineering for Generative AI
 > _2024–present_
 >
 > [University of Applied Sciences for Public Administration in Bavaria](https://www.aiv.hfoed.de/en/homepage.html), Munich, Germany

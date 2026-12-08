@@ -23,7 +23,7 @@ OUT = HERE / "public"
 
 SITE = "Christian Schmidt"
 BASE = "https://cschmidt.science"
-CREDITS = "Librarian Research Associate · Kula: Library Futures Academy · University of Victoria Libraries · Victoria, BC"
+CREDITS = "Strategic Initiatives Coordinator · Kula: Library Futures Academy · University of Victoria Libraries · Victoria, BC"
 SOCIAL = [
     ("LinkedIn", "https://www.linkedin.com/in/librarianshipahoi/"),
     ("Mastodon", "https://openbiblio.social/@Dieter_Boolean"),
@@ -342,7 +342,7 @@ def build_home():
 
     hero = f"""<section class="hero"><div class="wrap">
 <div class="hero-grid">
-{bars(HOME_BARS, ["img/portrait.jpg"])}
+{bars(HOME_BARS, ["img/hero-bar.jpg"])}
 <h1 class="display display-hero"><span style="--i:0">most</span><span style="--i:1">knowledge</span><span style="--i:2">should be</span><span style="--i:3">accessible</span><span style="--i:4">to all.</span></h1>
 </div>
 <p class="hero-name" aria-label="Christian Schmidt">Christian Schmidt</p>

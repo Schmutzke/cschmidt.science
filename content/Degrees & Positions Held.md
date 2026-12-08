@@ -24,8 +24,15 @@ description: Degrees, professional training, and positions held in libraries, pu
 
 ## Professional Experience
 
+> [!cv] Strategic Initiatives Coordinator
+> _Apr 2026–present_
+>
+> [Kula: Library Futures Academy](https://www.uvic.ca/library/about-us/kula-academy/index.php), [University of Victoria Libraries](https://www.uvic.ca/library/)
+>
+> Victoria, BC
+
 > [!cv] Librarian Research Associate
-> _Jan 2025–present_
+> _Jan 2025–Mar 2026_
 >
 > [Kula: Library Futures Academy](https://www.uvic.ca/library/about-us/kula-academy/index.php), [University of Victoria Libraries](https://www.uvic.ca/library/)
 >

@@ -4,7 +4,7 @@ title: Christian Schmidt
 description: Librarian, researcher, and educator at the University of Victoria. Open scholarship, AI literacy, and digital library innovation.
 ---
 
-# Librarian Research Associate
+# Strategic Initiatives Coordinator
 
 [Kula: Library Futures Academy](https://www.uvic.ca/library/about-us/kula-academy/index.php) | University of Victoria Libraries | Victoria, BC
 
